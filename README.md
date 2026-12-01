@@ -1,4 +1,4 @@
-# FireGate: Bounding Behaviour Change Before Training in Continual RL Fine-Tuning
+# Certified Policy Updates for Evolving Agents: Bounding Behaviour Change Before Training in Continual Learning
 
 **Paper:** [arXiv:2611.11979](https://arxiv.org/abs/2611.11979)
 
@@ -59,7 +59,7 @@ experiments as numbered steps, see `bash slurm/plan.sh steps`.
 
 ```bibtex
 @misc{hossen2026firegate,
-  title         = {FireGate: Bounding Behaviour Change Before Training in Continual RL Fine-Tuning},
+  title         = {Certified Policy Updates for Evolving Agents: Bounding Behaviour Change Before Training in Continual Learning},
   author        = {Hossen, Md Anwar and Jannesari, Ali},
   year          = {2026},
   eprint        = {2611.11979},
